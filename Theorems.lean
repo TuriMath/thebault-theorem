@@ -2,3 +2,4 @@
 import Theorems.Thebault.A
 import Theorems.Thebault.B
 import Theorems.Thebault.Equiv
+import Theorems.Thebault.Proof
