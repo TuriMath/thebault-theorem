@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+b5c81daaaf61e565e457aa1befcee8f01b94d95eca2bb3759090ac5aabe6cf03  Theorems/Thebault/A.lean
+b867743a48fceea3ee42ec74b297453c5fc9ae77507c2368e0abae8f10ddc849  Theorems/Thebault/B.lean
+93830c9ace514cf3ff3f6728f84e6e31c0164666ede6f651c080604d227d3935  Theorems/Thebault/Equiv.lean
