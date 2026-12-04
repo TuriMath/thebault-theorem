@@ -1,0 +1,14 @@
+{
+  "slug": "Thebault",
+  "issue": "TuriMath/thebault-theorem#1",
+  "tier": 3,
+  "source": "J.-L. Ayme, Sawayama and Thebault's theorem, Forum Geometricorum 3 (2003) 225-229, Thm 2",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Affine.Simplex.excenterWeightsUnnorm", "Affine.Triangle.volume_eq_height_mul", "Affine.Simplex.circumsphere_unique_dist_eq", "EuclideanGeometry.Sphere.isIntTangent_iff_dist_center", "EuclideanGeometry.Sphere.isExtTangent_iff_dist_center"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved for the coordinate statement B, then transferred to A by the equivalence. Normalise by an orthogonal frame change (D origin, BC the x-axis, A above). Sawayama's lemma in closed form: the contact point E of the circle in angle ADC has x = ((m+n)d - b m + g n)/(m+n+b+g) (m=|BD|, n=|DC|, d=|DA|, b=|CA|, g=|AB|), found by uniqueness of the positive root of the tangency quadratic; the two polynomial identities were certified by linear_combination from a sympy reduction modulo d^2, b^2, g^2. External tangency is excluded because (e+m)(e-n) <= 0 on the chord but would equal 2r(K+R) > 0."
+}
